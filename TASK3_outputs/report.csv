@@ -1,0 +1,6 @@
+,0
+lr_accuracy,0.719
+lr_roc_auc,0.7244682062278223
+rf_accuracy,0.74
+rf_roc_auc,0.750879997722917
+n_samples,5000.0
